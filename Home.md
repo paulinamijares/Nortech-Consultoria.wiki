@@ -7,6 +7,7 @@
 - **Ciberseguridad:** Protección contra amenazas y vulnerabilidades en aplicaciones y redes.
 - **Infraestructuras:** Diseño y gestión de infraestructuras tecnológicas para asegurar un funcionamiento óptimo.
 
+
 ## Equipo
 
 ### Líder
